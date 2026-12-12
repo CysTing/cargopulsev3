@@ -12,6 +12,14 @@ The latest local security milestone passed 263 Python tests, 14 Chrome tests and
 all four exact-image HIGH/CRITICAL gates. Lower findings and external acceptance
 remain open; see [the milestone evidence](docs/evidence/24-security-remediation.md).
 
+## See a recovery decision
+
+![CargoPulse recovery plan review using synthetic cargo data](apps/web/evidence/recover-plan-1440.png)
+
+CargoPulse helps an operator compare ways to re-route cargo after a disruption. In the local workspace, sign in with the evaluation role, load a synthetic disruption scenario, run the solver, and compare the proposed recovery with a reference policy. Then review the result before recording a human decision. A separately implemented verifier checks the proposed plan.
+
+[Run the local demo](#start-the-actual-application) · [Read the verification notes](#verification)
+
 ## Start the actual application
 
 Install Docker Engine/Compose, Python 3 and allow at least 4 GB for the stack.
